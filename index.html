@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="converter-card">
+            <div class="header-section">
+                <div class="logo">
+                    <i class="fas fa-thermometer-half"></i>
+                </div>
+                <h1>Temperature Converter Pro</h1>
+                <p class="subtitle">Convert between Celsius, Fahrenheit & Kelvin with precision</p>
+            </div>
+            
+            <div class="main-content">
+                <div class="input-panel">
+                    <div class="input-group">
+                        <label for="temperature">
+                            <i class="fas fa-thermometer-empty"></i>
+                            Temperature Value
+                        </label>
+                        <div class="input-wrapper">
+                            <input 
+                                type="number" 
+                                id="temperature" 
+                                placeholder="Enter temperature..."
+                                step="0.01"
+                                required
+                            >
+                            <div class="input-icon">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="unit-panels">
+                        <div class="unit-panel from-panel">
+                            <div class="panel-header">
+                                <i class="fas fa-arrow-down"></i>
+                                <span>From</span>
+                            </div>
+                            <div class="unit-options">
+                                <label class="unit-option">
+                                    <input type="radio" name="fromUnit" value="celsius" checked>
+                                    <div class="option-content">
+                                        <div class="unit-icon">°C</div>
+                                        <div class="unit-name">Celsius</div>
+                                    </div>
+                                </label>
+                                <label class="unit-option">
+                                    <input type="radio" name="fromUnit" value="fahrenheit">
+                                    <div class="option-content">
+                                        <div class="unit-icon">°F</div>
+                                        <div class="unit-name">Fahrenheit</div>
+                                    </div>
+                                </label>
+                                <label class="unit-option">
+                                    <input type="radio" name="fromUnit" value="kelvin">
+                                    <div class="option-content">
+                                        <div class="unit-icon">K</div>
+                                        <div class="unit-name">Kelvin</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="unit-panel to-panel">
+                            <div class="panel-header">
+                                <i class="fas fa-arrow-up"></i>
+                                <span>To</span>
+                            </div>
+                            <div class="unit-options">
+                                <label class="unit-option">
+                                    <input type="radio" name="toUnit" value="fahrenheit" checked>
+                                    <div class="option-content">
+                                        <div class="unit-icon">°F</div>
+                                        <div class="unit-name">Fahrenheit</div>
+                                    </div>
+                                </label>
+                                <label class="unit-option">
+                                    <input type="radio" name="toUnit" value="celsius">
+                                    <div class="option-content">
+                                        <div class="unit-icon">°C</div>
+                                        <div class="unit-name">Celsius</div>
+                                    </div>
+                                </label>
+                                <label class="unit-option">
+                                    <input type="radio" name="toUnit" value="kelvin">
+                                    <div class="option-content">
+                                        <div class="unit-icon">K</div>
+                                        <div class="unit-name">Kelvin</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button id="convertBtn" class="convert-btn">
+                    <i class="fas fa-magic"></i>
+                    <span>Convert Temperature</span>
+                </button>
+                
+                <div class="result-section" id="resultSection" style="display: none;">
+                    <div class="result-header">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Conversion Result</span>
+                    </div>
+                    <div class="result-display">
+                        <div class="result-value">
+                            <span id="resultValue">--</span>
+                            <span id="resultUnit">--</span>
+                        </div>
+                        <div class="conversion-info">
+                            <span id="conversionInfo">--</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="error-message" id="errorMessage" style="display: none;">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span id="errorText">Please enter a valid temperature value.</span>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <div class="quick-info">
+                    <div class="info-item">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Supports negative temperatures</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Mobile optimized</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
